@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "realfood",
+  "version": "${version}",
+  "name": "RealFood",
+  "description": "Realistic vanilla-friendly food spoilage, storage preservation, and sugar curing.",
+  "authors": [
+    "cool40058930-coder"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.realfood.RealFoodMod"
+    ]
+  },
+  "mixins": [
+    "realfood.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
